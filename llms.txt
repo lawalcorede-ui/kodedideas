@@ -1,0 +1,20 @@
+# Koded Ideas
+
+> Koded Ideas is a WordPress development and design studio in Lagos run by Lawal Korede (Korede.L). Services: WordPress websites, web design and landing pages, WooCommerce stores, AI-powered website building (Lovable, Bolt, Claude Code), book cover design, and website care and speed optimisation.
+
+## Key facts
+- Founder: Lawal Korede, WordPress developer and designer, 4+ years of experience, 50+ websites built.
+- Pricing (USD): basic websites $99 to $299, business websites and online stores from $299+, book covers from $70.
+- Contact: WhatsApp +234 903 116 1545, email kodedideas@gmail.com, based in Lagos, serving clients remotely worldwide.
+
+## Pages
+- [Home](https://YOUR-DOMAIN.com/)
+- [About](https://YOUR-DOMAIN.com/about)
+- [Services and pricing](https://YOUR-DOMAIN.com/services)
+- [Projects](https://YOUR-DOMAIN.com/projects)
+- [Blog](https://YOUR-DOMAIN.com/blog)
+- [Contact](https://YOUR-DOMAIN.com/contact)
+- [How Much Does a Website Cost in Lagos? A Simple Guide](https://YOUR-DOMAIN.com/blog/website-cost-lagos)
+- [How to Choose a Book Cover Designer: 7 Things Authors Should Check](https://YOUR-DOMAIN.com/blog/how-to-choose-a-book-cover-designer)
+- [Why every small business needs a fast WordPress site](https://YOUR-DOMAIN.com/blog/fast-wordpress-site)
+- [Building websites faster with Lovable, Bolt and Claude Code](https://YOUR-DOMAIN.com/blog/building-websites-with-ai)
