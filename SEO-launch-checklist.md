@@ -1,11 +1,7 @@
 # Koded Ideas: launch checklist
-
-1. Replace the placeholder domain: in /home/claude build `common.py` DOM = https://YOUR-DOMAIN.com. In the uploaded site, find & replace `https://YOUR-DOMAIN.com` with your real domain in all .html, sitemap.xml, robots.txt, llms.txt.
-2. Upload the contents of this folder to GitHub (repo root), import into Vercel, add your domain.
-3. Google Search Console: add the domain, submit /sitemap.xml, request indexing for Home, Services, Projects, Contact.
-4. Bing Webmaster Tools: import from Search Console.
-5. Google Business Profile: create "Koded Ideas" (service-area business, Lagos), same name/phone/email/website.
-6. Test at pagespeed.web.dev and search.google.com/test/rich-results.
-7. Publish one blog post every 2 weeks; link them to Services pages.
-8. Off-page: LinkedIn, Instagram, Facebook, Behance, Dribbble, Upwork, Fiverr, Nigerian directories; ask clients for real reviews and add them.
-9. Confirm: Beacon Health display permission, skill percentages (95/90/92), prices, WhatsApp number.
+1. Replace https://YOUR-DOMAIN.com with your real domain in all .html, sitemap.xml, robots.txt, llms.txt.
+2. Upload to GitHub (repo root); Vercel deploys automatically.
+3. Google Search Console: add domain, submit /sitemap.xml. Bing Webmaster Tools: import from GSC.
+4. Google Business Profile: create "Koded Ideas" (Lagos).
+5. Publish a blog post every 2 weeks; collect real client reviews; build profiles (LinkedIn, Behance, Upwork).
+6. Christmas Sale (15%, ends Dec 31, page /christmas-sale) switches off automatically; share the /christmas-sale link on WhatsApp status and Instagram.

@@ -3,7 +3,7 @@
 'use strict';
 var RM=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
 var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
-var WA='2349031161545';
+var WA='2349031162545';
 
 /* mobile menu */
 var nv=$('#nv'),mb=$('#mb');
@@ -117,7 +117,7 @@ if(fm){
     if(fm.querySelector('.hp input')&&fm.querySelector('.hp input').value)return;
     if(!fm.checkValidity()){fm.reportValidity();return}
     var w=window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(msg()),'_blank','noopener');
-    if(status)status.textContent=w?'Opening WhatsApp with your message. Just press send.':'If WhatsApp did not open, message me at +234 903 116 1545.';
+    if(status)status.textContent=w?'Opening WhatsApp with your message. Just press send.':'If WhatsApp did not open, message me at +234 903 116 2545.';
   });
   var em=$('#cf-mail');
   if(em)em.addEventListener('click',function(){
@@ -132,4 +132,22 @@ if(!RM&&'IntersectionObserver' in window){
   var ro=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var t=e.target;t.classList.add('in');ro.unobserve(t);setTimeout(function(){t.classList.remove('rv','in');t.style.transitionDelay='';t.removeAttribute('data-a')},1300+(parseInt(t.getAttribute('data-d'),10)||0))}})},{threshold:.12,rootMargin:'0px 0px -6% 0px'});
   R.forEach(function(r){$$(r[0]).forEach(function(el,i){if(el.closest('.hero'))return;el.classList.add('rv');el.setAttribute('data-a',r[1]);el.setAttribute('data-d',i*r[2]);el.style.transitionDelay=(i*r[2])+'ms';ro.observe(el)})});
 }
+/* december sale countdown: switches itself off after the end date */
+(function(){
+  var bars=$$('.sbar');if(!bars.length)return;
+  var end=Date.parse(bars[0].getAttribute('data-end'));if(isNaN(end))return;
+  function pad(n){return n<10?'0'+n:''+n}
+  function upd(){
+    var ms=end-Date.now();
+    if(ms<=0){$$('.ended').forEach(function(e){e.hidden=false});$$('[data-xm],.sbar,.sale').forEach(function(e){e.parentNode&&e.parentNode.removeChild(e)});return false}
+    var d=Math.floor(ms/864e5),h=Math.floor(ms%864e5/36e5),m=Math.floor(ms%36e5/6e4),s=Math.floor(ms%6e4/1e3);
+    var t=d+'d '+pad(h)+'h '+pad(m)+'m '+pad(s)+'s';
+    $$('.cdn').forEach(function(e){e.textContent=(e.classList.contains('cdb')?'':'Ends in ')+t});
+    return true;
+  }
+  var live=upd();if(live&&!RM)setInterval(upd,1000);
+  if(live&&!RM){var sn=document.createElement('div');sn.id='snow';sn.setAttribute('aria-hidden','true');
+    for(var i=0;i<26;i++){var f=document.createElement('i');f.textContent='\u2744';f.style.left=(Math.random()*100)+'%';f.style.fontSize=(10+Math.random()*16)+'px';f.style.animationDuration=(9+Math.random()*10)+'s';f.style.animationDelay=(-Math.random()*16)+'s';f.style.setProperty('--dx',(Math.random()*80-40)+'px');sn.appendChild(f)}
+    document.body.appendChild(sn);}
+})();
 })();
