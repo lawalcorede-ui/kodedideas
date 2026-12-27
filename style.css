@@ -287,3 +287,4 @@ body{font-size:16px}
 
 .cta-b{display:flex;gap:18px;align-items:center;flex-wrap:wrap;position:relative}.cta-wa{color:#fff;text-decoration:underline;text-underline-offset:3px;font-weight:500}.cta-wa:hover{color:var(--sky)}
 .pc.f .gb{background:var(--sky);color:var(--n)}.pc.f .gb i{background:#fff}
+.ty{text-align:center;padding:84px 0 50px}.ty .ok{width:84px;height:84px;border-radius:50%;background:var(--n);color:var(--sky);display:grid;place-items:center;margin:0 auto 22px;font-size:40px}

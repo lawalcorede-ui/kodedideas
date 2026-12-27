@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /thank-you
 
 Sitemap: https://YOUR-DOMAIN.com/sitemap.xml
