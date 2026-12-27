@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /thank-you
 
-Sitemap: https://YOUR-DOMAIN.com/sitemap.xml
+Sitemap: https://kodedideas.vercel.app/sitemap.xml

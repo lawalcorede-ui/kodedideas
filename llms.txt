@@ -8,13 +8,13 @@
 - Contact: WhatsApp +234 903 116 2545, email kodedideas@gmail.com, based in Lagos, serving clients remotely worldwide.
 
 ## Pages
-- [Home](https://YOUR-DOMAIN.com/)
-- [About](https://YOUR-DOMAIN.com/about)
-- [Services and pricing](https://YOUR-DOMAIN.com/services)
-- [Projects](https://YOUR-DOMAIN.com/projects)
-- [Blog](https://YOUR-DOMAIN.com/blog)
-- [Contact](https://YOUR-DOMAIN.com/contact)
-- [How Much Does a Website Cost in Lagos? A Simple Guide](https://YOUR-DOMAIN.com/blog/website-cost-lagos)
-- [How to Choose a Book Cover Designer: 7 Things Authors Should Check](https://YOUR-DOMAIN.com/blog/how-to-choose-a-book-cover-designer)
-- [Why every small business needs a fast WordPress site](https://YOUR-DOMAIN.com/blog/fast-wordpress-site)
-- [Building websites faster with Lovable, Bolt and Claude Code](https://YOUR-DOMAIN.com/blog/building-websites-with-ai)
+- [Home](https://kodedideas.vercel.app/)
+- [About](https://kodedideas.vercel.app/about)
+- [Services and pricing](https://kodedideas.vercel.app/services)
+- [Projects](https://kodedideas.vercel.app/projects)
+- [Blog](https://kodedideas.vercel.app/blog)
+- [Contact](https://kodedideas.vercel.app/contact)
+- [How Much Does a Website Cost in Lagos? A Simple Guide](https://kodedideas.vercel.app/blog/website-cost-lagos)
+- [How to Choose a Book Cover Designer: 7 Things Authors Should Check](https://kodedideas.vercel.app/blog/how-to-choose-a-book-cover-designer)
+- [Why every small business needs a fast WordPress site](https://kodedideas.vercel.app/blog/fast-wordpress-site)
+- [Building websites faster with Lovable, Bolt and Claude Code](https://kodedideas.vercel.app/blog/building-websites-with-ai)
